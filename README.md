@@ -57,23 +57,27 @@ pip install -r requirements.txt
 ## 🚀 How to Run
 
 1. **Clone or download this repository**
-2. **Navigate to the project directory**:
+    ``` bash
+    git clone https://github.com/Deep-cx-01/Assignment_FF.git
+    ```
+
+3. **Navigate to the project directory**:
    ```bash
    cd Assignment
    ```
 
-3. **Install required packages**:
+4. **Install required packages**:
    ```bash
    pip install -r requirements.txt
    ```
 
-4. **Launch Jupyter Notebook**:
+5. **Launch Jupyter Notebook**:
    ```bash
    jupyter notebook
    ```
 
-5. **Open `stock_price_prediction.ipynb`**
-6. **Run all cells sequentially** (Cell → Run All)
+6. **Open `stock_price_prediction.ipynb`**
+7. **Run all cells sequentially** (Cell → Run All)
 
 ## 📈 Approach and Methodology
 
@@ -243,32 +247,6 @@ This project successfully demonstrates:
 
 The final model provides a solid foundation for stock price prediction based on historical data patterns, with documented performance metrics and clear visualizations.
 
-## 🔮 Future Improvements
-
-Potential enhancements for better performance:
-
-1. **Advanced Time Series Models**:
-   - LSTM (Long Short-Term Memory) networks
-   - ARIMA or SARIMA models
-   - Prophet for time series forecasting
-
-2. **Hyperparameter Tuning**:
-   - Grid search or random search for optimal parameters
-   - Cross-validation with time series splits
-
-3. **Additional Features**:
-   - Technical indicators (RSI, MACD, Bollinger Bands)
-   - Market sentiment analysis
-   - External economic indicators
-
-4. **Ensemble Methods**:
-   - Stacking multiple models
-   - Weighted averaging of predictions
-
-5. **More Data**:
-   - Longer historical period
-   - Higher frequency data (hourly, minute-level)
-
 ## 📁 Project Structure
 
 ```
@@ -283,12 +261,14 @@ Assignment/
 
 ## 👨‍💻 Author
 
-Developed for Python Developer Intern 2026 Assignment
+**Deep** 
+| Contact Type | Details |
+|-------------|---------|
+| 📧 Email | er.deep.work@gmail.com |
+| 📞 Contact | +91-8168920736 |
+   
 
 ## 📄 License
 
 This project is created for educational purposes as part of an assignment.
 
----
-
-**Note**: This is a simplified model for demonstration purposes. Real-world stock price prediction requires consideration of many additional factors and should not be used for actual trading decisions without proper risk management and professional financial advice.
